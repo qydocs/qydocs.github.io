@@ -1,0 +1,20 @@
+title = "飘"
+theme = "hugo-book"
+
+defaultContentLanguage = "zh"
+languageCode = "zh-cn"
+enableGitInfo = true
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.highlight]
+  codeFences = true
+  style = 'manni'
+
+[params]
+  BookBreadcrumbs = true
+  BookPageLinks = true
+
+  BookRepo = "https://github.com/qydocs/qydocs.github.io/"
+  BookLastChangeLink = '{{ .Site.Params.BookRepo }}/commit/{{ .GitInfo.Hash }}'
