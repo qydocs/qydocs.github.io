@@ -12,4 +12,5 @@ permissions:
 
 jobs:
   deploy:
-    uses: qydocs/actions/.github/workflows/hugo_book_deploy.yml@main
+    uses: qydocs/actions/.github/workflows/hugo_deploy.yml@main
+    secrets: inherit

@@ -10,3 +10,7 @@
 
   - 梳理自身知识体系
   - 分享
+
+* 个人项目
+  1. [[https://qydocs.github.io/clay9-qykernel/][网络库 + RPC框架]]
+  2. [[https://qygame.github.io/docs/][棋牌游戏框架]]
