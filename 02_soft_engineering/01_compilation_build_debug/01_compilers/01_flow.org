@@ -1,0 +1,47 @@
+#+title: 编译流程
+* 编译流程
+  从源代码到可执行文件, 通常会经历 =预处理、编译、汇编= 和 =链接= 四个阶段.
+
+  用下面的 C++ 代码举例:
+  #+begin_src C++
+    #include <iostream>
+
+    int main(int argc, char *argv[]) {
+      return 0;
+    }
+  #+end_src
+
+  编译流程:
+  #+begin_steps
+  1. 预处理
+     #+begin_src shell
+       clang++ -E main.cc -o main.ii
+     #+end_src
+
+     main.cc(204B) -> main.ii(2.8M!)
+     头文件递归展开, 导致main.ii 巨大.
+
+  2. 编译
+     #+begin_src shell
+       clang++ -S main.ii -o main.s
+     #+end_src
+
+     main.ii -> main.s(12KB)
+     main.s 只包含了main.cc 代码
+
+  3. 汇编
+     #+begin_src shell
+       clang++ -c main.s -o main.o
+     #+end_src
+
+     main.s -> main.o(5.2KB)
+     main.o 包含了main.cc 的机器码和链接需要的信息
+
+  4. 链接
+     #+begin_src shell
+       clang++ main.o -o main
+     #+end_src
+
+     main.o -> main(1.2M!)
+     main 中包含了main.cc 的代码、动态连接信息、启动所需的代码、静态库代码
+  #+end_steps
