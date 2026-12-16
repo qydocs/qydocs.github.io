@@ -1,5 +1,5 @@
 #+title: GCC
-#+hugo_draft: true
+#+hugo_bookhidden: true
 
 * gcc
    1. 查看搜索路径

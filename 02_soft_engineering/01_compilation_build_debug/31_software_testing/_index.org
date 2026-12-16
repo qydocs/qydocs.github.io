@@ -1,5 +1,5 @@
 #+title: 软件测试
-#+hugo_draft: true
+#+hugo_bookhidden: true
 
 1. 单元测试
    单元测试, 没必要测试每一个函数,

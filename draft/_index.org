@@ -1,2 +1,2 @@
 #+title: 待整理或过时
-#+hugo_draft: true
+#+hugo_bookhidden: true
