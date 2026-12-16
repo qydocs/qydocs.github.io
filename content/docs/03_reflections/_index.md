@@ -1,7 +1,7 @@
 ---
 title: "个人思考"
 draft: false
-weight: 10
+weight: 3
 bookCollapseSection: false
 bookHidden: false
 params:

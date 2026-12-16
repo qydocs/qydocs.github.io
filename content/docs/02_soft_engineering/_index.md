@@ -1,12 +1,12 @@
 ---
-title: "常用软件"
+title: "软件工程"
 draft: false
-weight: 3
+weight: 2
 bookCollapseSection: false
 bookHidden: false
 params:
   bookFlatSection: true
-  bookIcon: monitor
+  bookIcon: tools
 ---
 
 对于工具类软件, 没有必要深入掌握其所有细节, 应根据实际使用频率和需求投入学习成本. <br/>
