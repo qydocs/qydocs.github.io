@@ -1,6 +1,5 @@
 +++
 title = "飘"
-layout = "landing"
 draft = false
 weight = 1
 bookCollapseSection = false
@@ -21,14 +20,6 @@ bookHidden = false
 
 -   梳理自身知识体系 <br/>
 -   分享 <br/>
-
----
-
-
-## 个人体系 {#个人体系}
-
-1.  [计算机知识体系](https://qydocs.github.io/docs/) <br/>
-2.  [常用软件](https://qydocs.github.io/docs/tools/) <br/>
 
 ---
 
