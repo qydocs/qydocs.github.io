@@ -4,3 +4,8 @@ draft = false
 weight = 3
 bookCollapseSection = true
 +++
+
+> I think you guys should stop learning languages and start learning programming already. <br/>
+> 
+> --- Tsoding ([X](https://x.com/tsoding)) <br/>
+
