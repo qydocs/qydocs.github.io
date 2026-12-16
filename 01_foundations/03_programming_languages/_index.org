@@ -1,1 +1,7 @@
 #+title: 编程语言
+
+#+begin_quote
+I think you guys should stop learning languages and start learning programming already.
+
+--- Tsoding ([[https://x.com/tsoding][X]])
+#+end_quote
