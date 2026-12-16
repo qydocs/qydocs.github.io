@@ -3,16 +3,7 @@ title = "飘"
 draft = false
 weight = 1
 bookCollapseSection = false
-layout = "landing"
 +++
-
-## 个人简介 {#个人简介}
-
--   昵称: wcq <br/>
--   描述: Hello world! <br/>
-
----
-
 
 ## 关于本站 {#关于本站}
 
