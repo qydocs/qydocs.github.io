@@ -54,3 +54,25 @@ bookCollapseSection = false
     > 不再先产生一个临时对象, 再进行对象转移, 而是直接合并了临时对象、目标对象. <br/>
 {{% /steps %}}
 
+---
+
+
+## C++ Auto 值推导 {#c-plus-plus-auto-值推导}
+
+1.  Auto: 按值推导表达式, 忽略引用、 const 等属性 <br/>
+2.  Auto&amp;: 按引用推导 <br/>
+3.  Auto&amp;&amp;: 如果传入的是左值, 就是左值引用; 如果是右值, 就是右值引用 <br/>
+    Auto&amp;&amp; 主要是为了完美转发. 使用场景基本在模板中. <br/>
+    比如下面的例子: <br/>
+    ```C++
+    template<typename T>
+    void wrapper(T&& value) {
+      process(std::forward<T>(value));
+    }
+    ```
+    
+    1.  如果没有T&amp;&amp;, 传入的时候会丢失 T 的左值右值属性. <br/>
+        但现在可以获得 T 的真实值属性 <br/>
+    2.  value 是左值, 直接传递给函数, 仍然会丢失 T 的属性. <br/>
+        std::forward&lt;T&gt; 可以在传递的时候, 保留 T 的属性 <br/>
+
