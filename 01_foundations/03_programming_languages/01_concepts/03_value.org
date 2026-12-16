@@ -2,7 +2,7 @@
 
 * 演进
   #+begin_steps
-  1. C++98/C++03: C 概念中的值模型
+  1. C++98/C++03: C 概念中的值模型: =lvalue=, =rvalue=
      lvalue: 可以在表达式左侧的值;
      rvalue: no-lvalue
   2. C++11: 移动语义引入
