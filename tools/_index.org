@@ -1,2 +1,0 @@
-#+title: 常用软件
-#+hugo_bookhidden: true
