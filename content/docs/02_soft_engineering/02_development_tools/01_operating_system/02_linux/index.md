@@ -9,7 +9,7 @@ bookCollapseSection = false
 
 | 信息 | 命令                             |
 |----|--------------------------------|
-| cpu | [cat /proc/cpuinfo](#orgb34d981) |
+| cpu | [cat /proc/cpuinfo](#org516da99) |
 
 ---
 
@@ -20,10 +20,10 @@ bookCollapseSection = false
 |----------|--------------------------|
 | linux发行版信息 | cat /etc/issue             |
 | kernel信息 | cat /proc/version, uname-a |
-| process    | [top](#orgaadd87c)         |
-| memory     | [free](#org8c2410a)        |
-| fd         | [查看与设置](#orgc6f2a29)  |
-| socket     | [ss](#orga77e77a), netstat |
+| process    | [top](#org8338568)         |
+| memory     | [free](#org7e5dad8)        |
+| fd         | [查看与设置](#org5dbbd8c)  |
+| socket     | [ss](#orgf4dc810), netstat |
 
 ---
 
@@ -38,7 +38,7 @@ bookCollapseSection = false
 | &amp;                | 程序后台运行, 后缀, 不占用标准输出 |
 | watch                | 周期性执行某个命令           |
 | crontab              | 定时任务                     |
-| sort                 | [排序](#org56b1831)          |
+| sort                 | [排序](#org344a18d)          |
 | wc                   | 统计行数                     |
 | readelf, nm, objdump | 查看库的封装信息             |
 
