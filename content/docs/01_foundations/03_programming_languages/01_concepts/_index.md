@@ -7,5 +7,6 @@ bookCollapseSection = true
 
 1.  RAII <br/>
 2.  错误与异常处理 <br/>
-3.  return 模型 <br/>
+3.  C++ 值类别 <br/>
+4.  return 模型 <br/>
 
