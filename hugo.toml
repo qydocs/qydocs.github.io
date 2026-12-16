@@ -12,6 +12,16 @@ enableGitInfo = true
   codeFences = true
   style = 'manni'
 
+[menu]
+[[menu.home]]
+  name = 'Home'
+  url = 'https://qydocs.github.io/'
+  weight = 10
+[[menu.home]]
+  name = 'Documents'
+  pageRef = '/docs/'
+  weight = 20
+
 [params]
   BookBreadcrumbs = true
   BookPageLinks = true
