@@ -3,6 +3,7 @@ title = "Grafana, loki, alloy"
 draft = false
 weight = 10
 bookCollapseSection = false
+bookHidden = false
 +++
 
 <div class="hint">

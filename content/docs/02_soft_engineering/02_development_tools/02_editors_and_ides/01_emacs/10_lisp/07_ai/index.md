@@ -3,6 +3,7 @@ title = "AI"
 draft = false
 weight = 7
 bookCollapseSection = false
+bookHidden = false
 +++
 
 ## 简述 {#简述}

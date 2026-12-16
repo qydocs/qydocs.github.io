@@ -3,6 +3,7 @@ title = "设计模式"
 draft = false
 weight = 2
 bookCollapseSection = false
+bookHidden = false
 +++
 
 design pattern 设计模式 <br/>

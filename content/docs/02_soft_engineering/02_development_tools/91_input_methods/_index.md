@@ -3,6 +3,7 @@ title = "Rime 输入法"
 draft = false
 weight = 91
 bookCollapseSection = false
+bookHidden = false
 +++
 
 ## 为什么需要 {#为什么需要}

@@ -3,6 +3,7 @@ title = "案例1: 依赖引用"
 draft = false
 weight = 1
 bookCollapseSection = false
+bookHidden = false
 +++
 
 ## 案例背景 {#案例背景}

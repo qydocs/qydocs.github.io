@@ -3,6 +3,7 @@ title = "org"
 draft = false
 weight = 5
 bookCollapseSection = true
+bookHidden = false
 +++
 
 org-mode一直被称为神器 <br/>

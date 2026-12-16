@@ -3,6 +3,7 @@ title = "ox-hugo"
 draft = false
 weight = 10
 bookCollapseSection = false
+bookHidden = false
 +++
 
 ## 为什么需要ox-hugo {#为什么需要ox-hugo}

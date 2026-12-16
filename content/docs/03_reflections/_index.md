@@ -3,6 +3,7 @@ title: "个人思考"
 draft: false
 weight: 3
 bookCollapseSection: false
+bookHidden: false
 params:
   bookFlatSection: true
   bookIcon: lightbulb

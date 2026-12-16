@@ -1,8 +1,9 @@
 +++
 title = "GCC"
-draft = true
+draft = false
 weight = 99
 bookCollapseSection = false
+bookHidden = true
 +++
 
 ## gcc {#gcc}

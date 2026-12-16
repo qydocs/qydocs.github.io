@@ -3,6 +3,7 @@ title = "Emacs"
 draft = false
 weight = 1
 bookCollapseSection = true
+bookHidden = false
 +++
 
 ## Emacs 优势 {#emacs-优势}

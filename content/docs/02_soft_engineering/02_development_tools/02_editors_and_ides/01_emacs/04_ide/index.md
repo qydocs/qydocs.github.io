@@ -3,6 +3,7 @@ title = "C++ IDE"
 draft = false
 weight = 4
 bookCollapseSection = false
+bookHidden = false
 +++
 
 Emacs 构造C++ IDE <br/>

@@ -3,6 +3,7 @@ title = "Hugo"
 draft = false
 weight = 1
 bookCollapseSection = false
+bookHidden = false
 +++
 
 ## 前言 {#前言}

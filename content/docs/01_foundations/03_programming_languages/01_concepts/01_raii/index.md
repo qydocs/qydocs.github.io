@@ -3,6 +3,7 @@ title = "RAII"
 draft = false
 weight = 1
 bookCollapseSection = false
+bookHidden = false
 +++
 
 ## 概念解释 {#概念解释}

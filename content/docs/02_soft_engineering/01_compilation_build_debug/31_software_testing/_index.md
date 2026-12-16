@@ -1,8 +1,9 @@
 +++
 title = "软件测试"
-draft = true
+draft = false
 weight = 31
 bookCollapseSection = false
+bookHidden = true
 +++
 
 1.  单元测试 <br/>

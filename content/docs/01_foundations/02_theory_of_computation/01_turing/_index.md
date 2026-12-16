@@ -3,6 +3,7 @@ title = "图灵机"
 draft = false
 weight = 1
 bookCollapseSection = false
+bookHidden = false
 +++
 
 图灵机是一种[计算模型](https://zh.wikipedia.org/wiki/%E8%AE%A1%E7%AE%97%E6%A8%A1%E5%9E%8B_(%E6%95%B0%E5%AD%A6)), 告诉"能计算什么" <br/>

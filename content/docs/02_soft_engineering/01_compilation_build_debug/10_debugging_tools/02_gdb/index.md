@@ -3,6 +3,7 @@ title = "GDB"
 draft = false
 weight = 2
 bookCollapseSection = false
+bookHidden = false
 +++
 
 ## proc总体状态查看 {#proc总体状态查看}

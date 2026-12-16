@@ -3,6 +3,7 @@ title = "Kubernetes"
 draft = false
 weight = 2
 bookCollapseSection = false
+bookHidden = false
 +++
 
 kubernetes, 简称k8s <br/>

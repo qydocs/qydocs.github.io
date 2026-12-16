@@ -3,6 +3,7 @@ title = "eshell"
 draft = false
 weight = 1
 bookCollapseSection = false
+bookHidden = false
 +++
 
 emacs自带的shell解释器, 正在尝试使用, 期望可以取代其他shell解析器(比如bash, zsh) <br/>

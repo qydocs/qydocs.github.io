@@ -3,6 +3,7 @@ title = "GNU Global"
 draft = false
 weight = 1
 bookCollapseSection = false
+bookHidden = false
 +++
 
 在project中生成TAGS文件, 方便索引 <br/>

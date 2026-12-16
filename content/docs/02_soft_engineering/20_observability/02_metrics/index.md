@@ -1,6 +1,7 @@
 +++
 title = "Metrics"
-draft = true
+draft = false
 weight = 2
 bookCollapseSection = false
+bookHidden = true
 +++

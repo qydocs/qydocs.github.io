@@ -3,6 +3,7 @@ title: "软件工程"
 draft: false
 weight: 2
 bookCollapseSection: false
+bookHidden: false
 params:
   bookFlatSection: true
   bookIcon: tools

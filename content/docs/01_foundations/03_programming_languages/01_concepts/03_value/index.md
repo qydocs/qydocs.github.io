@@ -3,6 +3,7 @@ title = "C++ 值类别"
 draft = false
 weight = 3
 bookCollapseSection = false
+bookHidden = false
 +++
 
 ## C++ 值类别演进 {#c-plus-plus-值类别演进}

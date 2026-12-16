@@ -3,6 +3,7 @@ title = "Redis"
 draft = false
 weight = 10
 bookCollapseSection = false
+bookHidden = false
 +++
 
 ## 基础 {#基础}

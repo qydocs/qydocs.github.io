@@ -3,6 +3,7 @@ title = "动态库与静态库"
 draft = false
 weight = 20
 bookCollapseSection = false
+bookHidden = false
 +++
 
 ## 差异区别 {#差异区别}

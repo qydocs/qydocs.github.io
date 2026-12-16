@@ -3,6 +3,7 @@ title = "Lambda 演算"
 draft = false
 weight = 2
 bookCollapseSection = false
+bookHidden = false
 +++
 
 λ演算是一种计算模型, 告诉"计算的本质如何表达" (计算就是函数应用与替换) <br/>

@@ -3,6 +3,7 @@ title = "可观测性"
 draft = false
 weight = 20
 bookCollapseSection = true
+bookHidden = false
 +++
 
 ## 背景介绍 {#背景介绍}

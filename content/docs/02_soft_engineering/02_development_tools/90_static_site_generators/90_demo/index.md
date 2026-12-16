@@ -3,6 +3,7 @@ title = "demo"
 draft = false
 weight = 90
 bookCollapseSection = false
+bookHidden = false
 +++
 
 org 经过ox-hugo, hugo, hugo book 后效果演示. <br/>
