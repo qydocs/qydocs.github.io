@@ -8,7 +8,7 @@ bookCollapseSection = false
 ## 演进 {#演进}
 
 {{% steps %}}
-1.  C++98/C++03: C 概念中的值模型 <br/>
+1.  C++98/C++03: C 概念中的值模型: `lvalue`, `rvalue` <br/>
     lvalue: 可以在表达式左侧的值; <br/>
     rvalue: no-lvalue <br/>
 2.  C++11: 移动语义引入 <br/>
