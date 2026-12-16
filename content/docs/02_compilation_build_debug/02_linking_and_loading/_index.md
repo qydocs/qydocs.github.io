@@ -1,9 +1,9 @@
 +++
-title = "动态库与静态库"
+title = "链接与加载"
 draft = false
-weight = 20
+weight = 2
 bookCollapseSection = false
-bookHidden = false
+bookHidden = true
 +++
 
 ## 差异区别 {#差异区别}

@@ -10,7 +10,7 @@ bookHidden = false
 
 | 信息 | 命令                             |
 |----|--------------------------------|
-| cpu | [cat /proc/cpuinfo](#org7aeb055) |
+| cpu | [cat /proc/cpuinfo](#orgb3cff3b) |
 
 ---
 
@@ -21,10 +21,10 @@ bookHidden = false
 |----------|--------------------------|
 | linux发行版信息 | cat /etc/issue             |
 | kernel信息 | cat /proc/version, uname-a |
-| process    | [top](#org68efca6)         |
-| memory     | [free](#orgfa77081)        |
-| fd         | [查看与设置](#orgfe09bd4)  |
-| socket     | [ss](#orgfe70086), netstat |
+| process    | [top](#orgee030cd)         |
+| memory     | [free](#org03b7edd)        |
+| fd         | [查看与设置](#org4d342cc)  |
+| socket     | [ss](#org16d873e), netstat |
 
 ---
 
@@ -39,7 +39,7 @@ bookHidden = false
 | &amp;                | 程序后台运行, 后缀, 不占用标准输出 |
 | watch                | 周期性执行某个命令           |
 | crontab              | 定时任务                     |
-| sort                 | [排序](#org7b09878)          |
+| sort                 | [排序](#org252a2f3)          |
 | wc                   | 统计行数                     |
 | readelf, nm, objdump | 查看库的封装信息             |
 

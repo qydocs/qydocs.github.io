@@ -1,7 +1,7 @@
 +++
-title = "Git"
+title = "版本控制"
 draft = false
-weight = 1
+weight = 12
 bookCollapseSection = false
 bookHidden = false
 +++
