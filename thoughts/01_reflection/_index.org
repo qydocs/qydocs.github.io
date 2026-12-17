@@ -1,4 +1,4 @@
-#+title: 个人思考
+#+title: 思想
 #+hugo_icon: lightbulb
 
 

@@ -1,0 +1,4 @@
+#+title: 辩论赛
+#+hugo_icon: debate
+
+尝试通过辩论的形式, 来理清思路

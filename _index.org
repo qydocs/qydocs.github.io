@@ -1,14 +1,18 @@
 #+title: 飘
+#+hugo_layout: landing
 
 * 关于本站
-  这里是我的个人技术空间, 不以教程为目的, 主要记录个人心得、思考与实践经验.
+  这里是我的个人技术空间, 不以教程为目的, 主要记录个人心得与实践经验.
   建立本站主要是为了:
 
   - 梳理和完善个人知识体系
-  - 沉淀技术实践经验
   - 分享
 
 * 链接
+  *碎碎念:*
+  1. [[https://qydocs.github.io/thoughts][碎碎念]]
+
+
   *个人知识库:*
   1. [[https://qydocs.github.io/it][编程知识库]]
   2. [[https://qydocs.github.io/tools][工具与软件]]
