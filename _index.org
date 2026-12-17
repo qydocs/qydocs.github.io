@@ -9,8 +9,8 @@
   - 分享
 
 * 链接
-  *碎碎念:*
-  1. [[https://qydocs.github.io/thoughts][碎碎念]]
+  *Blog:*
+  1. [[https://qydocs.github.io/thoughts][一些碎碎念]]
 
 
   *个人知识库:*
