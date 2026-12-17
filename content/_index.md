@@ -6,14 +6,6 @@ bookCollapseSection = false
 bookHidden = false
 +++
 
-## 个人简介 {#个人简介}
-
--   昵称: wcq <br/>
--   简介: Hello, World! <br/>
-
----
-
-
 ## 关于本站 {#关于本站}
 
 这里是我的个人技术空间, 不以教程为目的, 主要记录个人心得、思考与实践经验. <br/>
