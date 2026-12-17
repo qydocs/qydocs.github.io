@@ -21,14 +21,6 @@ enableGitInfo = true
     bookIcon = 'home'
     bookNewTab = false
 
-[[menu.after]]
-  name = 'Github'
-  url = 'https://github.com/clay9'
-  weight = 11
-  [menu.after.params]
-    bookIcon = 'github'
-    bookNewTab = false
-
 [params]
   BookBreadcrumbs = true
   BookPageLinks = true
