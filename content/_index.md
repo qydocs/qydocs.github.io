@@ -1,5 +1,6 @@
 +++
 title = "飘"
+layout = "landing"
 draft = false
 weight = 1
 bookCollapseSection = false
@@ -19,6 +20,10 @@ bookHidden = false
 
 
 ## 链接 {#链接}
+
+**碎碎念:** <br/>
+
+1.  [碎碎念](https://qydocs.github.io/thoughts) <br/>
 
 **个人知识库:** <br/>
 
