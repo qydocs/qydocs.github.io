@@ -2,16 +2,22 @@
 
 * 个人简介
   - 昵称: wcq
-  - 描述: Hello world!
+  - 简介: Hello, World!
 
 * 关于本站
-  本站不是教程文档, 只是记录自己的心得体会, 主要用来:
+  这里是我的个人技术空间, 不以教程为目的, 主要记录个人心得、思考与实践经验.
+  建立本站主要是为了:
 
-  - 梳理自身知识体系
+  - 梳理和完善个人知识体系
+  - 沉淀技术实践经验
   - 分享
-* 个人文档
+
+* 链接
+  *个人知识库:*
+  1. [[https://qydocs.github.io/it][编程知识库]]
+  2. [[https://qydocs.github.io/tools][工具与软件]]
 
 
-* 个人项目
-  1. [[https://qydocs.github.io/clay9-qykernel/][网络库 + RPC框架]]
+  *个人项目:*
+  1. [[https://qydocs.github.io/clay9-qykernel/][网络库与RPC框架]]
   2. [[https://qygame.github.io/docs/][棋牌游戏框架]]

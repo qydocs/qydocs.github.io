@@ -1,0 +1,2 @@
+#+title: 操作系统配置
+#+hugo_icon: monitor

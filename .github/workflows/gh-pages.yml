@@ -11,6 +11,24 @@ permissions:
   id-token: write
 
 jobs:
-  deploy:
+  deploy-main:
     uses: qydocs/actions/.github/workflows/hugo_deploy.yml@main
+    with:
+      exclude_dirs: "it,tools"
     secrets: inherit
+
+  deploy-it:
+    uses: qydocs/actions/.github/workflows/hugo_deploy_to_qydocs.yml@main
+    with:
+      docs_dir: "it"
+      target_repo: "it"
+    secrets:
+      QYDOCS_TOKEN: ${{ secrets.QYDOCS_TOKEN }}
+
+  deploy-tools:
+    uses: qydocs/actions/.github/workflows/hugo_deploy_to_qydocs.yml@main
+    with:
+      docs_dir: "tools"
+      target_repo: "tools"
+    secrets:
+      QYDOCS_TOKEN: ${{ secrets.QYDOCS_TOKEN }}
