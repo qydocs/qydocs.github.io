@@ -1,8 +1,0 @@
-#+title: Emacs
-
-*Emacs 配置:*
-1. Emacs 配置
-
-
-*Org 配置:*
-1. Org 配置GTD
