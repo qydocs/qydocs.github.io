@@ -1,2 +1,1 @@
 #+title: 通用工具
-#+hugo_icon: book-open
