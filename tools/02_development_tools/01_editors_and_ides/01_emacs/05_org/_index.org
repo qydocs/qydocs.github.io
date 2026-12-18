@@ -1,5 +1,0 @@
-#+title: org
-
-org-mode一直被称为神器
-主要有2大功能, 一是自身强大的文本模式(依赖 =org-mode=), 另一个则是 =org-agenda=
-推荐阅读: [[http://doc.norang.ca/org-mode.html][org心得体会]]
