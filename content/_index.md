@@ -7,7 +7,7 @@ bookCollapseSection = false
 bookHidden = false
 +++
 
-## 关于本站 {#关于本站}
+## About {#about}
 
 这里是我的个人技术空间, 不以教程为目的, 主要记录个人心得与实践经验. <br/>
 建立本站主要是为了: <br/>
@@ -18,7 +18,7 @@ bookHidden = false
 ---
 
 
-## 链接 {#链接}
+## Links {#links}
 
 **Blog:** <br/>
 
