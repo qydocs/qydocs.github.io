@@ -22,6 +22,7 @@ jobs:
     with:
       docs_dir: "it"
       target_repo: "it"
+      hugo_theme: "hugo-book"
     secrets:
       QYDOCS_TOKEN: ${{ secrets.QYDOCS_TOKEN }}
 
@@ -30,6 +31,7 @@ jobs:
     with:
       docs_dir: "tools"
       target_repo: "tools"
+      hugo_theme: "hugo-book"
     secrets:
       QYDOCS_TOKEN: ${{ secrets.QYDOCS_TOKEN }}
 
@@ -38,5 +40,6 @@ jobs:
     with:
       docs_dir: "thoughts"
       target_repo: "thoughts"
+      hugo_theme: "papermod"
     secrets:
       QYDOCS_TOKEN: ${{ secrets.QYDOCS_TOKEN }}
