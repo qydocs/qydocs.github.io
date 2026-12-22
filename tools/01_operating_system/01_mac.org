@@ -2,18 +2,18 @@
 
 * 软件推荐
 
-  | 软件           | 介绍                                 |
-  |----------------+--------------------------------------|
-  | [[https://brew.sh][HomeBrew]]       | 包管理软件                           |
-  | [[https://www.iina.io][IINA]]           | 视频播放软件                         |
-  | [[https://github.com/waydabber/BetterDisplay][Better Display]] | 更好的控制显示器, 尤其是对于2K显示器 |
-  | [[https://github.com/runjuu/InputSourcePro][InputSourcePro]] | 对APP进行单独的输入法控制            |
+  | 软件           | 介绍                      |
+  |----------------+---------------------------|
+  | [[https://brew.sh][HomeBrew]]       | 包管理                    |
+  | [[https://www.iina.io][IINA]]           | 视频播放                  |
+  | [[https://github.com/runjuu/InputSourcePro][InputSourcePro]] | 对APP进行单独的输入法控制 |
 
 
 * 已舍弃的软件
 
-  | 软件                   | 介绍                      |
-  |------------------------+---------------------------|
-  | [[https://www.alfredapp.com][Alfred]]                 | macos聚焦的替代           |
-  | [[https://pqrs.org/index.html][Karabiner]]              | 键位映射软件              |
-  | Annotate(AppStore下载) | 截屏软件, 同时支持gif录制 |
+  | 软件                   | 介绍                                 |
+  |------------------------+--------------------------------------|
+  | [[https://www.alfredapp.com][Alfred]]                 | 聚焦搜索的替代                       |
+  | [[https://pqrs.org/index.html][Karabiner]]              | 键位映射                             |
+  | Annotate(AppStore下载) | 截屏软件, 同时支持gif录制            |
+  | [[https://github.com/waydabber/BetterDisplay][Better Display]]         | 更好的控制显示器, 尤其是对于2K显示器 |
