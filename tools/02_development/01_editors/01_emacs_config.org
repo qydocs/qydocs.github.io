@@ -68,4 +68,8 @@
 
 * 键位设置
   1. 尽量使用Emacs 默认快捷键
+     Emacs 对快捷键的设置非常的合理. 比如:
+     - C-x 表示核心操作, 涵盖了Buffer, Window, File, Project 等
+     - C-c 单字母, 为用户预留的快捷键
+     - C-c 非单字母, 允许Major Mode 使用的快捷键
   2. 不同Major Mode, 尽量使用相似快捷键
