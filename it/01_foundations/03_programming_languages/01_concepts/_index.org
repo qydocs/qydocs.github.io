@@ -1,6 +1,11 @@
 #+title: 编程语言概念
 
-1. RAII
-2. 错误与异常处理
-3. C++ 值类别
-4. return 模型
+* 基础概念
+  1. Literal
+  2. Type
+  3. Value Category
+
+* 语言设计
+  1. return 模型
+  2. RAII
+  3. 错误与异常处理
