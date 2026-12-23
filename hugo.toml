@@ -2,7 +2,7 @@ title = "飘"
 theme = "hugo-book"
 
 defaultContentLanguage = "zh"
-languageCode = "zh-cn"
+locale = "zh-cn"
 enableGitInfo = true
 
 [markup.goldmark.renderer]
