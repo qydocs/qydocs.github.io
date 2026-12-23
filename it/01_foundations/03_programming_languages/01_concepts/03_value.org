@@ -47,20 +47,3 @@
      不再先产生一个临时对象, 再进行对象转移, 而是直接合并了临时对象、目标对象.
      #+end_quote
   #+end_steps
-* C++ Auto 值推导
-  1. Auto: 按值推导表达式, 忽略引用、 const 等属性
-  2. Auto&: 按引用推导
-  3. Auto&&: 如果传入的是左值, 就是左值引用; 如果是右值, 就是右值引用
-     Auto&& 主要是为了完美转发. 使用场景基本在模板中.
-     比如下面的例子:
-     #+begin_src C++
-       template<typename T>
-       void wrapper(T&& value) {
-         process(std::forward<T>(value));
-       }
-     #+end_src
-
-     1. 如果没有T&&, 传入的时候会丢失 T 的左值右值属性.
-        但现在可以获得 T 的真实值属性
-     2. value 是左值, 直接传递给函数, 仍然会丢失 T 的属性.
-        std::forward<T> 可以在传递的时候, 保留 T 的属性

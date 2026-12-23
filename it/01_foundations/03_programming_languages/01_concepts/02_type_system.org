@@ -1,0 +1,104 @@
+#+title: Type System
+#+date: 2026-12-23
+
+* Type 解决什么问题
+  #+begin_src C++
+    int a = 10;
+    double b = 3.14;
+    bool c = true;
+  #+end_src
+
+  Type 规定了:
+  1) 值的范围
+  2) 允许的操作
+  3) 操作的语义
+
+* 演进
+  以 C++ 为例, 展示演进历程.
+
+  #+begin_steps
+  1. C++98/C++03: 继承并扩充 C 的类型体系
+     1) 基本类型
+        - Void           : ~void~
+        - Boolean        : ~bool~
+        - Character      : ~char~, ~wchar_t~
+        - Integer        : (Type Specifier) ~short~, ~int~, ~long~, ~signed~, ~unsigned~
+        - Floating-point : ~float~, ~double~
+     2) 复合类型
+        - Enumeration    : ~enum~
+        - Pointer        : ~int*~, ~Persion*~
+        - Array          : ~int[10]~
+        - Function       : ~int()~
+        - REference      : ~T&~
+        - Class/Union    : ~Persion~
+  2. C++11: 类型推导
+     新增/扩充类型:
+     1) Integer            : ~long long~
+     2) Null Pointer       : ~std::nullptr_t~
+     3) Scoped Enumeration : ~enum class~
+
+     类型推导:
+     1) auto: 根据初始化表达式推导类型
+     2) decltype: 获取表达式的类型
+  3. C++14/C++17: 完善类型推导
+  4. C++20: Concepts
+  #+end_steps
+
+* 演进观察
+  1. C++ 语言本身新增的类型很少; C++ std 中, 增加了很多代表性的类型:
+     1) 智能指针: std::unique_ptr, std::shared_ptr
+     2) 结果: std::optional, std::expected
+  2. C++ 后面重点在演进 =类型推导=
+
+* 类型推导
+** Auto
+  1. Auto: 按值推导表达式, 忽略引用、 const 等属性
+  2. Auto&: 按引用推导
+  3. Auto&&: 如果传入的是左值, 就是左值引用; 如果是右值, 就是右值引用
+     Auto&& 主要是为了完美转发. 使用场景基本在模板中.
+     比如下面的例子:
+     #+begin_src C++
+       template<typename T>
+       void wrapper(T&& value) {
+         process(std::forward<T>(value));
+       }
+     #+end_src
+
+     1. 如果没有T&&, 传入的时候会丢失 T 的左值右值属性.
+        但现在可以获得 T 的真实值属性
+     2. value 是左值, 直接传递给函数, 仍然会丢失 T 的属性.
+        std::forward<T> 可以在传递的时候, 保留 T 的属性
+** decltype
+   #+begin_src C++
+     int value = 10;
+     decltype(value) a = 20;
+     decltype((value)) b = a;
+   #+end_src
+
+   1. decltype(value): 表达式的类型, int
+   2. decltype((value)): 表达式的类型引用, int&
+
+
+* 对比其他语言 C、Rust、Go
+** Type 对比
+  不看语法差异(Type Specifier), 只去看语言中对Type 的设计.
+
+  语言的类型体系, 体现了语言设计的思想.
+  - C++ 的类型体系丰富(臃肿), 既有底层内存相关, 也有类、引用等抽象机制, 还包括了一些语言本身的补丁类型(比如 Null Pointer)
+  - C 的类型体系非常精简, 重点在数据表示、内存访问和函数操作. 没有C++的类类型和引用类型;
+  - Rust 的类型体系强调所有权, 以及通过枚举和Trait 表达抽象
+
+
+  1. 对于基础类型(Boolean, Integer, Floating-point, Character, String) 都有支持
+     C 需要自己构造; C++ 需要借助std
+  2. 对于基础复合类型(Array, Enumeration, Pointer, Function) 都有支持
+  3. 对于引用类型, C 没有提供支持
+  4. 对于类类型, C, Rust, Go 都没有提供支持
+
+** Type 推导对比
+   除了C, 其他语言都需要类型推导.
+   为什么都需要类型推导呢?
+
+   类型推导应该是现代语言的标配:
+   1. 类型推导, 可以减少重复描述, 对于程序员友好
+   2. 泛型编程需要类型推导
