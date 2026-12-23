@@ -1,4 +1,4 @@
-#+title: C++ 值类别
+#+title: Value Category
 
 * C++ 值类别演进
   #+begin_steps

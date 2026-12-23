@@ -1,0 +1,45 @@
+#+title: 类型推导
+#+date: 2026-12-23
+
+* C++ 类型推导
+** Auto
+  1. Auto: 按值推导表达式, 忽略引用、 const 等属性
+  2. Auto&: 按引用推导
+  3. Auto&&: 如果传入的是左值, 就是左值引用; 如果是右值, 就是右值引用
+     Auto&& 主要是为了完美转发. 使用场景基本在模板中.
+     比如下面的例子:
+     #+begin_src C++
+       template<typename T>
+       void wrapper(T&& value) {
+         process(std::forward<T>(value));
+       }
+     #+end_src
+
+     1. 如果没有T&&, 传入的时候会丢失 T 的左值右值属性.
+        但现在可以获得 T 的真实值属性
+     2. value 是左值, 直接传递给函数, 仍然会丢失 T 的属性.
+        std::forward<T> 可以在传递的时候, 保留 T 的属性
+** decltype
+   #+begin_src C++
+     int value = 10;
+     decltype(value) a = 20;  // 返回int
+     decltype((value)) b = a; // 返回int&
+   #+end_src
+   1. 规则一: 不带括号的变量名, 直接返回变量的声明类型.
+   2. 规则二: 其他表达式, 根据 Value Category 决定类型:
+      - lvalue  -> T&
+      - xvalue  -> T&&
+      - prvalue -> T
+
+      #+begin_quote
+      [!NOTE]
+      这里的 T 是表达式的类型
+      #+end_quote
+
+* 对比其他语言 C、Rust、Go
+  除了C, 其他语言都需要类型推导.
+  为什么都需要类型推导呢?
+
+  类型推导应该是现代语言的标配:
+  1. 类型推导, 可以减少重复描述, 对于程序员友好
+  2. 泛型编程需要类型推导

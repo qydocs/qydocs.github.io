@@ -1,17 +1,16 @@
-#+title: Type System
+#+title: Type
 #+date: 2026-12-23
 
-* Type 解决什么问题
+* Type 是什么
+  在思考这个之前, 先看一个例子:
   #+begin_src C++
-    int a = 10;
-    double b = 3.14;
-    bool c = true;
+    a + b
   #+end_src
 
-  Type 规定了:
-  1) 值的范围
-  2) 允许的操作
-  3) 操作的语义
+  如果没有 Type, 我们就无法判断 =a= =b= 代表什么, 也无法判断 =+= 是否合法, 以及 =+= 具体执行什么操作.
+  当我们知道 =a= 和 =b= 的 Type 是 =int= 时, 就可以根据语言的类型规则理解这个表达式.
+
+  Type 描述 =值、对象或表达式= 的性质, 例如数据类型、允许的操作及其语义.
 
 * 演进
   以 C++ 为例, 展示演进历程.
@@ -50,37 +49,7 @@
      2) 结果: std::optional, std::expected
   2. C++ 后面重点在演进 =类型推导=
 
-* 类型推导
-** Auto
-  1. Auto: 按值推导表达式, 忽略引用、 const 等属性
-  2. Auto&: 按引用推导
-  3. Auto&&: 如果传入的是左值, 就是左值引用; 如果是右值, 就是右值引用
-     Auto&& 主要是为了完美转发. 使用场景基本在模板中.
-     比如下面的例子:
-     #+begin_src C++
-       template<typename T>
-       void wrapper(T&& value) {
-         process(std::forward<T>(value));
-       }
-     #+end_src
-
-     1. 如果没有T&&, 传入的时候会丢失 T 的左值右值属性.
-        但现在可以获得 T 的真实值属性
-     2. value 是左值, 直接传递给函数, 仍然会丢失 T 的属性.
-        std::forward<T> 可以在传递的时候, 保留 T 的属性
-** decltype
-   #+begin_src C++
-     int value = 10;
-     decltype(value) a = 20;
-     decltype((value)) b = a;
-   #+end_src
-
-   1. decltype(value): 表达式的类型, int
-   2. decltype((value)): 表达式的类型引用, int&
-
-
 * 对比其他语言 C、Rust、Go
-** Type 对比
   不看语法差异(Type Specifier), 只去看语言中对Type 的设计.
 
   语言的类型体系, 体现了语言设计的思想.
@@ -94,11 +63,3 @@
   2. 对于基础复合类型(Array, Enumeration, Pointer, Function) 都有支持
   3. 对于引用类型, C 没有提供支持
   4. 对于类类型, C, Rust, Go 都没有提供支持
-
-** Type 推导对比
-   除了C, 其他语言都需要类型推导.
-   为什么都需要类型推导呢?
-
-   类型推导应该是现代语言的标配:
-   1. 类型推导, 可以减少重复描述, 对于程序员友好
-   2. 泛型编程需要类型推导
