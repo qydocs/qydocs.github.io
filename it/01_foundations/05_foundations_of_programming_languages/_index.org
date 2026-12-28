@@ -1,4 +1,4 @@
-#+title: 编程语言
+#+title: 编程语言基础
 
 #+begin_quote
 I think you guys should stop learning languages and start learning programming already.
