@@ -26,7 +26,7 @@ bookHidden = false
 
 **个人知识库:** <br/>
 
-1.  [编程知识库](https://qydocs.github.io/it) <br/>
+1.  [计算机科学知识库](https://qydocs.github.io/cs) <br/>
 2.  [工具与软件](https://qydocs.github.io/tools) <br/>
 
 **个人项目:** <br/>
