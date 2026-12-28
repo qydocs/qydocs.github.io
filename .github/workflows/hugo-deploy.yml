@@ -20,8 +20,8 @@ jobs:
   deploy-it:
     uses: qydocs/actions/.github/workflows/hugo_deploy_to_qydocs.yml@main
     with:
-      docs_dir: "it"
-      target_repo: "it"
+      docs_dir: "computer_science"
+      target_repo: "cs"
       hugo_theme: "hugo-book"
     secrets:
       QYDOCS_TOKEN: ${{ secrets.QYDOCS_TOKEN }}

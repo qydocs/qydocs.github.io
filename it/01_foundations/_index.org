@@ -1,2 +1,0 @@
-#+title: 计算机基础
-#+hugo_icon: book-open
