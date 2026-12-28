@@ -5,3 +5,14 @@ I think you guys should stop learning languages and start learning programming a
 
 --- Tsoding ([[https://x.com/tsoding][X]])
 #+end_quote
+
+
+* 基础概念
+  1. Literal
+  2. Type
+  3. Value Category
+
+* 语言设计
+  1. return 模型
+  2. RAII
+  3. 错误与异常处理
