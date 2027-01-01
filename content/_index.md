@@ -31,6 +31,7 @@ bookHidden = false
 
 **个人项目:** <br/>
 
-1.  [网络库与RPC框架](https://qydocs.github.io/clay9-qykernel/) <br/>
-2.  [棋牌游戏框架](https://qygame.github.io/docs/) <br/>
+1.  [C++ 网络库](https://qydocs.github.io/clay9-qynet/) <br/>
+2.  [自定义 RPC 框架](https://qydocs.github.io/clay9-qykernel/) <br/>
+3.  [棋牌游戏框架](https://qygame.github.io/docs/) <br/>
 
