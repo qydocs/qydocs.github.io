@@ -19,5 +19,6 @@
 
 
   *个人项目:*
-  1. [[https://qydocs.github.io/clay9-qykernel/][网络库与RPC框架]]
-  2. [[https://qygame.github.io/docs/][棋牌游戏框架]]
+  1. [[https://qydocs.github.io/clay9-qynet/][C++ 网络库]]
+  2. [[https://qydocs.github.io/clay9-qykernel/][自定义 RPC 框架]]
+  3. [[https://qygame.github.io/docs/][棋牌游戏框架]]
